@@ -1,0 +1,39 @@
+{
+ "fail_rate": "0.15",
+ "rate": 325.24,
+ "duration_s": 300,
+ "created": 97572,
+ "started_attempts_ge1": 269,
+ "attempts_distribution": {
+  "0": 97303,
+  "1": 238,
+  "2": 27,
+  "3": 4
+ },
+ "share_attempts_gt1": 0.1152,
+ "f": 0.15,
+ "failed": 2,
+ "share_failed_of_started": 0.00743,
+ "f_cubed": 0.00337,
+ "done": 263,
+ "queued_at_end": 97303,
+ "done_during_generation": 227,
+ "running_at_end": 4,
+ "tasks_with_gt1_result": 0,
+ "X_run_done_per_s": 0.76,
+ "X_R_no_crash": 464.63,
+ "restarts_current_pods": {
+  "worker-5f8db7b664-642kr": 6,
+  "worker-5f8db7b664-bm29v": 6,
+  "worker-5f8db7b664-lkmp4": 5,
+  "worker-5f8db7b664-nvgzv": 6,
+  "worker-5f8db7b664-wg9wm": 6
+ },
+ "restarts_sum": 29,
+ "scenario": {
+  "pod": "worker-5f8db7b664-5v729",
+  "t_del_db": 1795803178.686221,
+  "tasks": {},
+  "pod_was_running": false
+ }
+}

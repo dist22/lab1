@@ -11,7 +11,6 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 		load_test.py = load_test.py
 		step7_calc.py = step7_calc.py
 		prometheus.yml = prometheus.yml
-		load_test_2.py = load_test_2.py
 		load_test_3.py = load_test_3.py
 		plot_step8.py = plot_step8.py
 		plot_step10.py = plot_step10.py
@@ -21,6 +20,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 		delete.ps1 = delete.ps1
 		step_3.py = step_3.py
 	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Worker", "Worker\Worker.csproj", "{37E9750A-CD42-47FA-B66E-6F5C251445A9}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -32,5 +33,9 @@ Global
 		{B2006737-4EE1-47C4-8DDE-CDA0FDDDB2CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B2006737-4EE1-47C4-8DDE-CDA0FDDDB2CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B2006737-4EE1-47C4-8DDE-CDA0FDDDB2CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{37E9750A-CD42-47FA-B66E-6F5C251445A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37E9750A-CD42-47FA-B66E-6F5C251445A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37E9750A-CD42-47FA-B66E-6F5C251445A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37E9750A-CD42-47FA-B66E-6F5C251445A9}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

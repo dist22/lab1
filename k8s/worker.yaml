@@ -1,0 +1,57 @@
+﻿apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: worker-config
+data:
+  PGHOST: "postgres"
+  WEB_URL: "http://web:8080"
+  RESOURCE: "implants"
+  LEASE_SECONDS: "15"
+  T_POLL_MS: "10"
+  FAIL_RATE: "0"
+  CLAIM_MODE: "naive"
+  Q_LO: "0.05"
+  Q_HI: "0.95"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: worker
+spec:
+  selector:
+    matchLabels:
+      app: worker
+  template:
+    metadata:
+      labels:
+        app: worker
+    spec:
+      terminationGracePeriodSeconds: 30
+      containers:
+        - name: worker
+          image: worker:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8000
+          resources:
+            requests:
+              cpu: "250m"
+            limits:
+              cpu: "500m"
+              memory: "512Mi"
+          envFrom:
+            - configMapRef:
+                name: worker-config
+          env:
+            - name: PGUSER
+              valueFrom:
+                secretKeyRef: { name: postgres-secret, key: POSTGRES_USER }
+            - name: PGPASSWORD
+              valueFrom:
+                secretKeyRef: { name: postgres-secret, key: DB_PASSWORD }
+            - name: PGDATABASE
+              valueFrom:
+                secretKeyRef: { name: postgres-secret, key: POSTGRES_DB }
+            - name: WORKER_ID
+              valueFrom:
+                fieldRef: { fieldPath: metadata.name }

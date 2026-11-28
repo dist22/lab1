@@ -1,0 +1,52 @@
+{
+ "fail_rate": "0",
+ "rate": 325.24,
+ "duration_s": 90,
+ "created": 29271,
+ "started_attempts_ge1": 29271,
+ "attempts_distribution": {
+  "1": 29270,
+  "2": 1
+ },
+ "share_attempts_gt1": 0.0,
+ "f": 0.0,
+ "failed": 0,
+ "share_failed_of_started": 0.0,
+ "f_cubed": 0.0,
+ "done": 29271,
+ "queued_at_end": 0,
+ "done_during_generation": 29010,
+ "running_at_end": 0,
+ "tasks_with_gt1_result": 0,
+ "X_run_done_per_s": 322.33,
+ "X_R_no_crash": 464.63,
+ "restarts_current_pods": {
+  "worker-85cf465c7f-k4rlx": 0,
+  "worker-85cf465c7f-nd2mz": 0,
+  "worker-85cf465c7f-ndlbz": 0,
+  "worker-85cf465c7f-qf22l": 0,
+  "worker-85cf465c7f-rwsnt": 0
+ },
+ "restarts_sum": 0,
+ "scenario": {
+  "kill_method": "docker exec k8s-lab3-worker: kill -9 1974, далі kubectl delete --grace-period=0 --force",
+  "pod": "worker-85cf465c7f-brt67",
+  "t_del_db": 1795822561.198637,
+  "tasks": {
+   "12156": {
+    "attempts0": 1,
+    "token0": 1,
+    "lease_until": 1795822576.201452,
+    "status": "done",
+    "attempts": 2,
+    "token": 2,
+    "worker": "worker-85cf465c7f-qf22l",
+    "t_back": 15.7,
+    "results": 1,
+    "result_worker": "worker-85cf465c7f-qf22l",
+    "expected_back_s": 15.0
+   }
+  },
+  "pod_was_running": true
+ }
+}

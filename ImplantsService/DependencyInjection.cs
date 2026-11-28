@@ -20,6 +20,10 @@ public static class DependencyInjection
 
         services.AddDbContextPool<AppDbContext>(options =>
             options.UseNpgsql(connStringBuilder.ConnectionString));
+        
+        services.AddSingleton(NpgsqlDataSource.Create(
+            configuration.GetConnectionString("DefaultConnection")!));
+        services.AddHostedService<TaskGaugesService>();
 
         return services;
     }

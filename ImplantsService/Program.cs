@@ -17,10 +17,10 @@ var app = builder.Build();
 app.UseSwagger();
 app.UseSwaggerUI();
 
+app.UseCustomObservability();
 app.UseMetricServer(); 
 app.UseMiddleware<PrometheusMetricsMiddleware>();
 
-app.UseCustomObservability();
 
 app.MapControllers();
 

@@ -1,0 +1,26 @@
+{
+ "before": {
+  "id": 1,
+  "attempts": 1,
+  "token": 1,
+  "status": "running",
+  "worker": "worker-6f5b497bc-p2pxq",
+  "lease_until": "2026-11-26 01:09:41.598877+00"
+ },
+ "after": {
+  "status": "done",
+  "attempts": 2,
+  "token": 2,
+  "worker": "worker-6f5b497bc-xgqhb",
+  "finished_at": "2026-11-26 01:09:42.247292+00"
+ },
+ "zero_rows": [
+  "ZERO-ROWS op=finish task=1 token=1 worker=worker-6f5b497bc-p2pxq",
+  "LOST task=1 token=1 worker=worker-6f5b497bc-p2pxq (задачу забрав інший воркер)"
+ ],
+ "reap": [
+  "REAP worker=worker-6f5b497bc-xgqhb requeued=1 failed=0 tasks=[1(status=queued,attempts=1,token=1)]"
+ ],
+ "results_for_task": 1,
+ "method": "docker exec k8s-lab3-worker: kill -STOP 2239 (вузол кластера)"
+}

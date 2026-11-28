@@ -1,0 +1,37 @@
+{
+ "exit": {
+  "worker-7df47d4c44-7xcvc": [
+   0,
+   "Completed"
+  ],
+  "worker-7df47d4c44-cr6p5": [
+   0,
+   "Completed"
+  ],
+  "worker-7df47d4c44-qmw69": [
+   0,
+   "Completed"
+  ],
+  "worker-7df47d4c44-r8477": [
+   0,
+   "Completed"
+  ],
+  "worker-7df47d4c44-rtl6l": [
+   0,
+   "Completed"
+  ]
+ },
+ "created": 19514,
+ "done": 19514,
+ "failed": 0,
+ "queued_or_running_left": 0,
+ "results_rows": 19514,
+ "tasks_with_gt1_result": 0,
+ "tasks_attempts_gt1": 0,
+ "RETURNED_lines": 0,
+ "SIGTERM_lines": 5,
+ "clean_exit_lines": 5,
+ "LOST_lines": 0,
+ "old_pods": 5,
+ "restart_duration_s": 2.7
+}

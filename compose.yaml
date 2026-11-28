@@ -21,7 +21,9 @@
       context: .
       dockerfile: ImplantsService/Dockerfile
     environment:
-      ConnectionStrings__DefaultConnection: "Host=db;Port=5432;Database=implants_db;Username=postgres;Password=${DB_PASSWORD};Maximum Pool Size=30;Minimum Pool Size=5;"
+      DB_POOL_SIZE: "15"
+      ConnectionStrings__DefaultConnection: "Host=db;Port=5432;Database=implants_db;Username=postgres;Password=${DB_PASSWORD};Maximum Pool Size=15;Minimum Pool Size=5;"
+    stop_grace_period: 30s       
     depends_on:
       db:
         condition: service_healthy
@@ -30,7 +32,7 @@
     deploy:
       resources:
         limits:
-          cpus: '1.5'
+          cpus: "1.5"            
           memory: 1G
 
   balancer:
@@ -43,20 +45,20 @@
       - web
     networks:
       - app_network
-  
-  
+
   prometheus:
     image: prom/prometheus:latest
     container_name: prometheus
     ports:
       - "9090:9090"
     volumes:
-      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
       - prometheus_data:/prometheus
     command:
-      - '--config.file=/etc/prometheus/prometheus.yml'
+      - "--config.file=/etc/prometheus/prometheus.yml"
+      - "--storage.tsdb.path=/prometheus"
     networks:
-      - app_network  
+      - app_network
     restart: always
 
 volumes:
