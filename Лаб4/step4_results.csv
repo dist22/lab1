@@ -1,0 +1,10 @@
+tag,mode,T_poll_ms,n,rows_in_results,n_dup_table,D_table,DONE_in_logs,n_dup_logs,D_logs,LOST_in_logs,workers_seen,pods_at_end,VALID,max_lock_waiters,queue_empty_after_s,claims_total,empty_claims,claim_p99_ms,claim_p50_ms
+s4_skip_a,skip,1,300,300,0,0.0,300,0,0.0,0,5,5,True,0,8.1,9495,9195,4.48,1.12
+s4_skip_b,skip,1,300,300,0,0.0,300,0,0.0,0,5,5,True,0,5.0,6460,6160,4.22,0.95
+s4_skip_c,skip,1,300,300,0,0.0,300,0,0.0,0,5,5,True,0,5.1,6778,6478,4.44,1.21
+s4_fu_a,forupdate,1,300,300,0,0.0,300,0,0.0,0,5,5,True,0,5.0,6116,5816,7.45,0.93
+s4_fu_b,forupdate,1,300,300,0,0.0,300,0,0.0,0,5,5,True,0,5.0,5998,5698,7.73,1.13
+s4_fu_c,forupdate,1,300,300,0,0.0,300,0,0.0,0,5,5,True,0,5.0,6046,5746,8.93,1.45
+s4b_skip,skip,1,300,300,0,0.0,300,0,0.0,0,5,5,True,0,1.0,0,74,4058,3758,2.9,0.9
+s4b_fu,forupdate,1,300,300,0,0.0,300,0,0.0,0,5,5,True,0,1.0,2,73,4109,3809,4.74,0.85
+s4b_fu2,forupdate,1,300,300,0,0.0,300,0,0.0,0,5,5,True,0,1.0,1,73,4120,3820,4.81,0.95

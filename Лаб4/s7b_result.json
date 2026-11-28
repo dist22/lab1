@@ -1,0 +1,16 @@
+{
+ "tag": "s7b",
+ "factor": 1.3,
+ "rate_target": 604.02,
+ "duration_s": 120,
+ "created_total": 72482,
+ "rate_achieved": 604.1,
+ "queue_end_db": 43455,
+ "queue_end_gauge": 42758.0,
+ "Wq_first100_s": 0.5336,
+ "Wq_last100_s": 96.4626,
+ "X_during_generation": 242.9,
+ "done_total": 72482,
+ "results_total": 72482,
+ "attempts_gt1": 0
+}

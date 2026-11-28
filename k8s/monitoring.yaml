@@ -170,6 +170,18 @@ data:
             replacement: '${1}:8080'
           - source_labels: [__meta_kubernetes_pod_name]
             target_label: pod
+      - job_name: 'worker'
+        metrics_path: '/metrics'
+        kubernetes_sd_configs: [{ role: pod }]
+        relabel_configs:
+          - source_labels: [__meta_kubernetes_pod_label_app]
+            action: keep
+            regex: worker
+          - source_labels: [__meta_kubernetes_pod_ip]
+            target_label: __address__
+            replacement: '${1}:8000'
+          - source_labels: [__meta_kubernetes_pod_name]
+            target_label: pod
       - job_name: 'postgres'
         static_configs:
           - targets: ['postgres-exporter:9187']

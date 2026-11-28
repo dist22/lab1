@@ -1,0 +1,101 @@
+[*] Перевірка бази на наявність 100 записів...
+[*] Модель з'єднань: 8 * R = 8 * 5 = 40 постійних з'єднань, закриття після 100 запитів
+[*] Початок прогону (unix): 1795804468.931
+
+=== ВІДРІЗОК 1: 90 с, 325.24 RPS ===
+t=   0s  step= 1  target=325.24  sent=   325  2xx=   306  non2xx=    0  tmo=    0  conn=    0  p50=   39.5  p95=  313.2  p99=  332.7 ms
+t=   1s  step= 1  target=325.24  sent=   323  2xx=   325  non2xx=    0  tmo=    0  conn=    0  p50=   22.6  p95=   58.2  p99=   66.3 ms
+t=   2s  step= 1  target=325.24  sent=   330  2xx=   345  non2xx=    0  tmo=    0  conn=    0  p50=   20.5  p95=   55.1  p99=   67.1 ms
+t=   3s  step= 1  target=325.24  sent=   328  2xx=   323  non2xx=    0  tmo=    0  conn=    0  p50=   15.7  p95=   42.5  p99=   51.9 ms
+t=   4s  step= 1  target=325.24  sent=   320  2xx=   315  non2xx=    0  tmo=    0  conn=    0  p50=   17.2  p95=   49.1  p99=   58.5 ms
+t=   5s  step= 1  target=325.24  sent=   331  2xx=   340  non2xx=    0  tmo=    0  conn=    0  p50=   14.7  p95=   36.8  p99=   59.0 ms
+t=   6s  step= 1  target=325.24  sent=   326  2xx=   321  non2xx=    0  tmo=    0  conn=    0  p50=   16.3  p95=   36.9  p99=   54.7 ms
+t=   7s  step= 1  target=325.24  sent=   324  2xx=   326  non2xx=    0  tmo=    0  conn=    0  p50=   14.1  p95=   46.4  p99=   63.2 ms
+t=   8s  step= 1  target=325.24  sent=   303  2xx=   299  non2xx=    0  tmo=    0  conn=    0  p50=   16.2  p95=   86.4  p99=   97.1 ms
+t=   9s  step= 1  target=325.24  sent=   287  2xx=   257  non2xx=    0  tmo=    0  conn=    0  p50=  360.7  p95=  420.0  p99=  443.2 ms
+t=  10s  step= 1  target=325.24  sent=   387  2xx=   420  non2xx=    0  tmo=    0  conn=    0  p50=   81.3  p95=  262.3  p99=  300.0 ms
+t=  11s  step= 1  target=325.24  sent=   192  2xx=   186  non2xx=    0  tmo=    0  conn=    0  p50=   17.1  p95=   39.3  p99=   95.0 ms
+t=  12s  step= 1  target=325.24  sent=   367  2xx=   348  non2xx=    0  tmo=    0  conn=    0  p50=  552.6  p95=  784.1  p99= 1023.0 ms
+t=  13s  step= 1  target=325.24  sent=   410  2xx=   442  non2xx=    0  tmo=    0  conn=    0  p50=   37.2  p95=  301.2  p99=  767.6 ms
+t=  14s  step= 1  target=325.24  sent=   332  2xx=   322  non2xx=    0  tmo=    0  conn=    0  p50=   14.5  p95=   49.9  p99=   55.5 ms
+t=  15s  step= 1  target=325.24  sent=   325  2xx=   319  non2xx=    0  tmo=    0  conn=    0  p50=   19.2  p95=   48.6  p99=   51.9 ms
+t=  16s  step= 1  target=325.24  sent=   311  2xx=   325  non2xx=    0  tmo=    0  conn=    0  p50=   14.2  p95=   45.1  p99=   58.6 ms
+t=  17s  step= 1  target=325.24  sent=   333  2xx=   323  non2xx=    0  tmo=    0  conn=    0  p50=   17.4  p95=   41.8  p99=   45.8 ms
+t=  18s  step= 1  target=325.24  sent=   328  2xx=   340  non2xx=    0  tmo=    0  conn=    0  p50=   16.2  p95=   48.3  p99=   59.2 ms
+t=  19s  step= 1  target=325.24  sent=   329  2xx=   322  non2xx=    0  tmo=    0  conn=    0  p50=   14.6  p95=   37.4  p99=   44.2 ms
+t=  20s  step= 1  target=325.24  sent=   319  2xx=   326  non2xx=    0  tmo=    0  conn=    0  p50=   14.8  p95=   37.4  p99=   49.7 ms
+t=  21s  step= 1  target=325.24  sent=   327  2xx=   314  non2xx=    0  tmo=    0  conn=    0  p50=   14.5  p95=   36.3  p99=   49.0 ms
+t=  22s  step= 1  target=325.24  sent=   330  2xx=   339  non2xx=    0  tmo=    0  conn=    0  p50=   20.3  p95=   48.3  p99=   61.3 ms
+t=  23s  step= 1  target=325.24  sent=   289  2xx=   279  non2xx=    0  tmo=    0  conn=    0  p50=   19.2  p95=  113.4  p99=  268.6 ms
+t=  24s  step= 1  target=325.24  sent=   102  2xx=   102  non2xx=    0  tmo=    0  conn=    0  p50=  391.5  p95=  854.7  p99= 1027.2 ms
+t=  25s  step= 1  target=325.24  sent=   186  2xx=   186  non2xx=    0  tmo=    0  conn=    0  p50=  860.9  p95= 1227.3  p99= 1498.1 ms
+t=  26s  step= 1  target=325.24  sent=   213  2xx=   216  non2xx=    0  tmo=    0  conn=    0  p50= 1427.6  p95= 1576.9  p99= 1893.5 ms
+t=  27s  step= 1  target=325.24  sent=   548  2xx=   519  non2xx=    0  tmo=    0  conn=    0  p50= 1388.3  p95= 1675.6  p99= 1938.4 ms
+t=  28s  step= 1  target=325.24  sent=   606  2xx=   633  non2xx=    0  tmo=    0  conn=    0  p50=  541.6  p95=  923.7  p99=  988.1 ms
+t=  29s  step= 1  target=325.24  sent=   330  2xx=   329  non2xx=    0  tmo=    0  conn=    0  p50=   18.0  p95=   43.7  p99=   55.7 ms
+t=  30s  step= 1  target=325.24  sent=   317  2xx=   325  non2xx=    0  tmo=    0  conn=    0  p50=   22.8  p95=   91.1  p99=  127.5 ms
+t=  31s  step= 1  target=325.24  sent=   332  2xx=   332  non2xx=    0  tmo=    0  conn=    0  p50=   23.4  p95=   56.3  p99=   71.2 ms
+t=  32s  step= 1  target=325.24  sent=   329  2xx=   332  non2xx=    0  tmo=    0  conn=    0  p50=   23.8  p95=  110.2  p99=  125.8 ms
+t=  33s  step= 1  target=325.24  sent=   325  2xx=   328  non2xx=    0  tmo=    0  conn=    0  p50=   10.4  p95=   47.9  p99=   64.7 ms
+t=  34s  step= 1  target=325.24  sent=   316  2xx=   314  non2xx=    0  tmo=    0  conn=    0  p50=    9.9  p95=   33.2  p99=   40.1 ms
+t=  35s  step= 1  target=325.24  sent=   325  2xx=   317  non2xx=    0  tmo=    0  conn=    0  p50=   10.4  p95=   33.1  p99=  278.6 ms
+t=  36s  step= 1  target=325.24  sent=   328  2xx=   336  non2xx=    0  tmo=    0  conn=    0  p50=   13.0  p95=   39.5  p99=  275.2 ms
+t=  37s  step= 1  target=325.24  sent=   332  2xx=   321  non2xx=    0  tmo=    0  conn=    0  p50=   12.7  p95=   49.2  p99=  273.4 ms
+t=  38s  step= 1  target=325.24  sent=   323  2xx=   327  non2xx=    0  tmo=    0  conn=    0  p50=   20.3  p95=   53.0  p99=  286.7 ms
+t=  39s  step= 1  target=325.24  sent=   325  2xx=   320  non2xx=    0  tmo=    0  conn=    0  p50=   25.8  p95=   61.1  p99=  244.6 ms
+t=  40s  step= 1  target=325.24  sent=   328  2xx=   324  non2xx=    0  tmo=    0  conn=    0  p50=   21.8  p95=   46.4  p99=   50.7 ms
+t=  41s  step= 1  target=325.24  sent=   322  2xx=   339  non2xx=    0  tmo=    0  conn=    0  p50=   18.4  p95=   41.3  p99=   48.9 ms
+t=  42s  step= 1  target=325.24  sent=   313  2xx=   293  non2xx=    0  tmo=    0  conn=    0  p50=   92.2  p95=  162.7  p99=  182.9 ms
+t=  43s  step= 1  target=325.24  sent=   337  2xx=   356  non2xx=    0  tmo=    0  conn=    0  p50=   13.4  p95=   67.4  p99=   94.8 ms
+t=  44s  step= 1  target=325.24  sent=   322  2xx=   324  non2xx=    0  tmo=    0  conn=    0  p50=   11.4  p95=   37.1  p99=   43.5 ms
+t=  45s  step= 1  target=325.24  sent=   332  2xx=   318  non2xx=    0  tmo=    0  conn=    0  p50=   11.5  p95=   33.2  p99=   37.1 ms
+t=  46s  step= 1  target=325.24  sent=   325  2xx=   322  non2xx=    0  tmo=    0  conn=    0  p50=   16.2  p95=   41.9  p99=   57.4 ms
+t=  47s  step= 1  target=325.24  sent=   265  2xx=   271  non2xx=    0  tmo=    0  conn=    0  p50=   46.8  p95=  113.2  p99=  166.5 ms
+t=  48s  step= 1  target=325.24  sent=   373  2xx=   370  non2xx=    0  tmo=    0  conn=    0  p50=   72.2  p95=  237.1  p99=  436.3 ms
+t=  49s  step= 1  target=325.24  sent=   322  2xx=   325  non2xx=    0  tmo=    0  conn=    0  p50=   36.5  p95=   68.7  p99=  308.7 ms
+t=  50s  step= 1  target=325.24  sent=   338  2xx=   336  non2xx=    0  tmo=    0  conn=    0  p50=   32.3  p95=   73.3  p99=  341.6 ms
+t=  51s  step= 1  target=325.24  sent=   327  2xx=   328  non2xx=    0  tmo=    0  conn=    0  p50=   18.4  p95=   49.7  p99=   65.1 ms
+t=  52s  step= 1  target=325.24  sent=   323  2xx=   333  non2xx=    0  tmo=    0  conn=    0  p50=   14.4  p95=   40.5  p99=   59.6 ms
+t=  53s  step= 1  target=325.24  sent=   326  2xx=   317  non2xx=    0  tmo=    0  conn=    0  p50=   16.0  p95=   49.1  p99=   59.0 ms
+t=  54s  step= 1  target=325.24  sent=   325  2xx=   324  non2xx=    0  tmo=    0  conn=    0  p50=   19.9  p95=   58.3  p99=   70.7 ms
+t=  55s  step= 1  target=325.24  sent=   328  2xx=   334  non2xx=    0  tmo=    0  conn=    0  p50=   13.7  p95=   36.9  p99=   41.9 ms
+t=  56s  step= 1  target=325.24  sent=   326  2xx=   325  non2xx=    0  tmo=    0  conn=    0  p50=   13.9  p95=   40.7  p99=   51.1 ms
+t=  57s  step= 1  target=325.24  sent=   314  2xx=   316  non2xx=    0  tmo=    0  conn=    0  p50=   11.0  p95=   34.4  p99=   39.3 ms
+t=  58s  step= 1  target=325.24  sent=   329  2xx=   324  non2xx=    0  tmo=    0  conn=    0  p50=   14.5  p95=   35.5  p99=   42.3 ms
+t=  59s  step= 1  target=325.24  sent=   326  2xx=   336  non2xx=    0  tmo=    0  conn=    0  p50=   14.0  p95=   49.8  p99=  273.8 ms
+t=  60s  step= 1  target=325.24  sent=   325  2xx=   317  non2xx=    0  tmo=    0  conn=    0  p50=   10.5  p95=   50.9  p99=  273.8 ms
+t=  61s  step= 1  target=325.24  sent=   332  2xx=   335  non2xx=    0  tmo=    0  conn=    0  p50=   16.4  p95=   57.9  p99=  286.8 ms
+t=  62s  step= 1  target=325.24  sent=   325  2xx=   320  non2xx=    0  tmo=    0  conn=    0  p50=   16.0  p95=   55.5  p99=  287.3 ms
+t=  63s  step= 1  target=325.24  sent=   316  2xx=   322  non2xx=    0  tmo=    0  conn=    0  p50=   10.3  p95=   41.5  p99=  274.9 ms
+t=  64s  step= 1  target=325.24  sent=   328  2xx=   331  non2xx=    0  tmo=    0  conn=    0  p50=   11.2  p95=   32.3  p99=   37.5 ms
+t=  65s  step= 1  target=325.24  sent=   319  2xx=   320  non2xx=    0  tmo=    0  conn=    0  p50=    9.0  p95=   27.7  p99=   34.2 ms
+t=  66s  step= 1  target=325.24  sent=   331  2xx=   322  non2xx=    0  tmo=    0  conn=    0  p50=   11.1  p95=   34.8  p99=   43.2 ms
+t=  67s  step= 1  target=325.24  sent=   331  2xx=   332  non2xx=    0  tmo=    0  conn=    0  p50=   20.4  p95=   49.8  p99=   59.8 ms
+t=  68s  step= 1  target=325.24  sent=   320  2xx=   319  non2xx=    0  tmo=    0  conn=    0  p50=   24.4  p95=   60.5  p99=   82.6 ms
+t=  69s  step= 1  target=325.24  sent=   329  2xx=   328  non2xx=    0  tmo=    0  conn=    0  p50=   22.6  p95=   58.6  p99=   64.7 ms
+t=  70s  step= 1  target=325.24  sent=   328  2xx=   334  non2xx=    0  tmo=    0  conn=    0  p50=   10.2  p95=   30.5  p99=   47.9 ms
+t=  71s  step= 1  target=325.24  sent=   322  2xx=   320  non2xx=    0  tmo=    0  conn=    0  p50=   10.9  p95=   40.9  p99=   64.0 ms
+t=  72s  step= 1  target=325.24  sent=   322  2xx=   325  non2xx=    0  tmo=    0  conn=    0  p50=   12.5  p95=   40.8  p99=  283.3 ms
+t=  73s  step= 1  target=325.24  sent=   330  2xx=   322  non2xx=    0  tmo=    0  conn=    0  p50=   16.8  p95=   52.4  p99=  285.2 ms
+t=  74s  step= 1  target=325.24  sent=   321  2xx=   323  non2xx=    0  tmo=    0  conn=    0  p50=   19.9  p95=   58.2  p99=  260.5 ms
+t=  75s  step= 1  target=325.24  sent=   331  2xx=   326  non2xx=    0  tmo=    0  conn=    0  p50=   16.1  p95=   41.9  p99=  280.8 ms
+t=  76s  step= 1  target=325.24  sent=   322  2xx=   326  non2xx=    0  tmo=    0  conn=    0  p50=   11.5  p95=   38.7  p99=  274.9 ms
+t=  77s  step= 1  target=325.24  sent=   325  2xx=   332  non2xx=    0  tmo=    0  conn=    0  p50=   15.2  p95=   40.2  p99=   50.8 ms
+t=  78s  step= 1  target=325.24  sent=   319  2xx=   301  non2xx=    0  tmo=    0  conn=    0  p50=   21.7  p95=   71.7  p99=   87.0 ms
+t=  79s  step= 1  target=325.24  sent=   330  2xx=   349  non2xx=    0  tmo=    0  conn=    0  p50=   24.6  p95=   58.0  p99=   79.8 ms
+t=  80s  step= 1  target=325.24  sent=   330  2xx=   320  non2xx=    0  tmo=    0  conn=    0  p50=   24.8  p95=   58.2  p99=   66.7 ms
+t=  81s  step= 1  target=325.24  sent=   319  2xx=   321  non2xx=    0  tmo=    0  conn=    0  p50=   20.8  p95=   46.5  p99=   58.8 ms
+t=  82s  step= 1  target=325.24  sent=   325  2xx=   330  non2xx=    0  tmo=    0  conn=    0  p50=   16.4  p95=   47.1  p99=   61.3 ms
+t=  83s  step= 1  target=325.24  sent=   332  2xx=   330  non2xx=    0  tmo=    0  conn=    0  p50=   10.9  p95=   42.8  p99=   50.2 ms
+t=  84s  step= 1  target=325.24  sent=   325  2xx=   314  non2xx=    0  tmo=    0  conn=    0  p50=   14.2  p95=   40.2  p99=  238.8 ms
+t=  85s  step= 1  target=325.24  sent=   322  2xx=   322  non2xx=    0  tmo=    0  conn=    0  p50=   14.8  p95=   47.5  p99=  309.8 ms
+t=  86s  step= 1  target=325.24  sent=   329  2xx=   329  non2xx=    0  tmo=    0  conn=    0  p50=   20.5  p95=   56.7  p99=  251.8 ms
+t=  87s  step= 1  target=325.24  sent=   322  2xx=   333  non2xx=    0  tmo=    0  conn=    0  p50=   16.7  p95=   47.8  p99=  266.3 ms
+t=  88s  step= 1  target=325.24  sent=   325  2xx=   324  non2xx=    0  tmo=    0  conn=    0  p50=   14.7  p95=   42.3  p99=  263.7 ms
+t=  89s  step= 1  target=325.24  sent=   322  2xx=   330  non2xx=    0  tmo=    0  conn=    0  p50=   13.0  p95=   36.3  p99=   47.7 ms
+[*] Збережено: s9f1.csv та s9f1_pods.csv
+[*] Створено задач: 29271, ідентифікатори: s9f1_tasks.csv
+
+================ ПІДСУМОК ================
+Відрізок | Target | 2xx RPS (середнє за відрізок)
+  # 1    | 325.24 |      325.1
