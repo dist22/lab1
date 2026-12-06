@@ -1,0 +1,45 @@
+{
+ "env": {
+  "python": "3.10.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "logical_cores": 16,
+  "gil_enabled": true,
+  "switch_interval_s": 0.005
+ },
+ "args": {
+  "mode": "tcs",
+  "lock": "global",
+  "policy": "writer",
+  "n": 3,
+  "duration": 10.0,
+  "warmup": 1.0,
+  "repeat": 3,
+  "reps": 1000000,
+  "seed": 1,
+  "out": null
+ },
+ "runs": [
+  {
+   "lock": "global",
+   "reps": 1000000,
+   "t_cs_w_us": 0.5213017,
+   "t_cs_r_us": 0.1623174,
+   "timer_overhead_us": 0.0173602
+  },
+  {
+   "lock": "global",
+   "reps": 1000000,
+   "t_cs_w_us": 0.9498991,
+   "t_cs_r_us": 0.3179131,
+   "timer_overhead_us": 0.091541
+  },
+  {
+   "lock": "global",
+   "reps": 1000000,
+   "t_cs_w_us": 0.9364823,
+   "t_cs_r_us": 0.2987951,
+   "timer_overhead_us": 0.0854997
+  }
+ ],
+ "median_index": 2
+}

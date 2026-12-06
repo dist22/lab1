@@ -1,0 +1,60 @@
+{
+ "env": {
+  "python": "3.10.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "logical_cores": 16,
+  "gil_enabled": true,
+  "switch_interval_s": 0.005
+ },
+ "args": {
+  "mode": "x1",
+  "lock": "rw",
+  "policy": "writer",
+  "n": 3,
+  "duration": 10.0,
+  "warmup": 1.0,
+  "repeat": 3,
+  "reps": 1000000,
+  "seed": 1,
+  "out": null
+ },
+ "runs": [
+  {
+   "lock": "rw",
+   "n_w": 2,
+   "n_r": 1,
+   "D": 10.0,
+   "N_w": 1684092,
+   "N_r": 842046,
+   "X1": 252613.8,
+   "X1_w": 168409.2,
+   "X1_r": 84204.6,
+   "invariant_errors": []
+  },
+  {
+   "lock": "rw",
+   "n_w": 2,
+   "n_r": 1,
+   "D": 10.0,
+   "N_w": 1372244,
+   "N_r": 686122,
+   "X1": 205836.6,
+   "X1_w": 137224.4,
+   "X1_r": 68612.2,
+   "invariant_errors": []
+  },
+  {
+   "lock": "rw",
+   "n_w": 2,
+   "n_r": 1,
+   "D": 10.0,
+   "N_w": 1389908,
+   "N_r": 694954,
+   "X1": 208486.2,
+   "X1_w": 138990.8,
+   "X1_r": 69495.4,
+   "invariant_errors": []
+  }
+ ],
+ "median_index": 2
+}
